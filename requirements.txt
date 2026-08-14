@@ -1,0 +1,2 @@
+# No external packages are required for this beginner project.
+# The script uses Python's built-in csv module only.
